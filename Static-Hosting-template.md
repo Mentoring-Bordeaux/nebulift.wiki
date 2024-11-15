@@ -1,5 +1,3 @@
-# Static Hosting template
-
 ## What it does
 
 This template creates an Azure Storage Account to host an `index.html` file.
