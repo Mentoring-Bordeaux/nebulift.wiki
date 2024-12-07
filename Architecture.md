@@ -2,9 +2,8 @@
 
 ## Nebulift general architecture
 
-![Nebulift general architecture](docs/figures/nebulift-general-archi.svg)
+![nebulift-general-archi.svg](https://github.com/Mentoring-Bordeaux/nebulift/blob/main/docs/figures/nebulift-general-archi.svg)
 
 ## Nebulift backend architecture
 
-![Nebulift backend class diagram] (docs/figures/nebulift-back-classes.svg)
-
+![nebulift-back-classes.svg](https://github.com/Mentoring-Bordeaux/nebulift/blob/main/docs/figures/nebulift-back-classes.svg)
